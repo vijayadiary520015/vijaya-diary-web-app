@@ -1,5 +1,7 @@
 # Vijaya Diary Milk Parlour - Fresh Milk & Dairy Products Web App
 
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fvijayadiary520015%2Fvijaya-diary-web-app)
+
 A simple and clean web application for fresh milk and dairy products from Vijaya Diary Milk Parlour, Singh Nagar, Vijayawada. Fully responsive and optimized for both desktop and mobile browsers with direct WhatsApp ordering.
 
 ## 🚀 Features
